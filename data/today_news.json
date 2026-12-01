@@ -1,125 +1,45 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "news": [
     {
-      "title": "選舉後第1個交易日開紅盤！台股盤中漲逾1300點 重返4萬點大關 - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMikANBVV95cUxOVjhwQTBsa3B3RWtpZmJxeHg0MUh6QzlFOUZ4cnZyUEFIU01tVTZhTW9ra2pJUW4tUUU5djZlbGI1YkxpU093bENNeU42TVFVZWp5NHY0SW5fZnNNUTZFeXkyUDN6OWd0TDB3alRTdThSZDhvN3hCUlJhZmNab185TnpmY0YzQWpOT3BLYi1GY1pRQVlFSDl1clhOZ1E4a3k5Y2FCS25pZ1JZVlZSdUxycmw0Yk1aeVBpZVRydXJuM3BnQkh6TjlRcHhDNWd6ajB0QUFPSkxleEFVbUc2OExlZzFmSHJseHkyaXFBX2VNVEhqY094OUZXb0tPWUYtUU9FR3dFbVEtbDlwdjBkSURpSVNJTWpUTUdnREI0ZGVaaURxWm5nQl95SnJVX1RoNkxVZTM5VVlFcmExTW04MXlWbkxzZV9heVFibUhQclN6Y2ZueDlMVE01aktOT3BDQXNxNzk4MU53OVE3WGpvNnpLWlA5VG9JVVpxeTlkdmJjLWhkYnFVUmtEeDNjMDdrQmtS?oc=5",
-      "published": "Mon, 30 Nov 2026 01:21:01 GMT",
-      "summary": "選舉後第1個交易日開紅盤！台股盤中漲逾1300點 重返4萬點大關  Yahoo股市【Yahoo早盤】台股選後大漲逾1300點重返4萬點大關 分析師林漢偉：尾盤MSCI季調恐震  Yahoo股市快訊／台股40K回來了！選後首交易　大漲1170點來到40478點  ETtoday財經雲年底作帳行情 法人看好選後台股  自由時報〈台股開盤〉選後台積領軍電子股反攻 早盤漲逾1,300點站回4萬 光通訊、ASIC走強  鉅亨網",
+      "title": "被動元件一起衝！「這檔」連4漲29.4%帶華新科、禾伸堂、信昌電、金山電漲停 蜜望實漲8% - Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbzdZVlVqdFcyVmVVQk1PMnpWXzQ5Q1FQXzVLRldwLVo3OUp0OW9BenJPU2ZtWGs1VHVTWkx0eTNZUzktYVZFUTRQZTRJQ3ZCMUdJbXhNVkZsUEp5czJ3bkVpM2lVdlpfMXJWRmxaVGRNczlZNWFtNWdpWk9ad0o1dDcyMElrOTBaM2R1RnNJS0NfcmNWU2taZkN1MkJfZkszNnJTTGl6ZXRsTTVGMndhaWhveU5UNE01U3BtS3JKeVZxTnZmVzg4NWVXdW42UlBjZmJQN1RrSk9laWlFbkE?oc=5",
+      "published": "Tue, 01 Dec 2026 03:16:41 GMT",
+      "summary": "被動元件一起衝！「這檔」連4漲29.4%帶華新科、禾伸堂、信昌電、金山電漲停 蜜望實漲8%  Yahoo股市台股2天狂飆近2800點是陷阱？陳嘉偉突喊「快逃」曝12月血腥聖誕節 警告摸底還太早  Yahoo股市台股連2週狂飆逾5000點真回神？專家揭「3大未爆彈」埋在明年 這關恐讓多頭再翻車  Yahoo股市〈台股開盤〉台積電重返2300元 電子股多點開花指數一度漲逾800點  鉅亨網再見4萬2！晶圓雙雄領逾1300家同樂 指數漲逾千點  自由財經",
       "source": "Google News Global",
-      "display_time": "11/30 09:21"
+      "display_time": "12/01 11:16"
     },
     {
-      "title": "威剛股價反彈近5%！董座喊「DRAM鬼故事太多了」直言明年供給仍追不上需求 - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMitgNBVV95cUxQU1ppa0FiVkEycWJ2ODN0NGVGZXlSUld5dUlhREdqR0VoaFBSQTgwT0pQMkNXdmNjcGlVLVk4Yi1NYmdSVi1sZzhRWm5zdHpDQlZtbTMteXY5bnU1cFpOdEotMllhNXdYY21yTkY3U3RDcXFpdy1mNmwwWjF4YnViQ3VGMFJhU09RMnNTYUhHbWVDXzlDQ0pqdmMydWpwWVNBcEpQRGJ5VVprcUNxYVJRV29fcHp6b3NaVTNTMmh4dlduNUotZUFPWjB6aGJ5NVVhMFZfbjlaS0VNV0xKeUxvaXNaT01VT01Ic1NtMnRGZzBHWkZmREdaVC1RclVBZnFwZ2xqN1pveFc3eEhyUzNIVXBWZEgtYWoxaklGbUZFc2ZfS1lpb1pvbkdEbTFMaUNKX3ZZUm5QZWtnSkxOb1lpcWkxaVBqc08yRDFaY0pTRTlfZlFuNXF6VEpTWkRGWUVIYmZNeWtKRlZaV0tkOC1tRUxCWDFvVFJHSFBmaTdaMlh1UDdRMzJJR3VVVTdsZmUyMzlKRFlFZXp2eFp1Y3ZEYTNTbU1EX0U1amoyeFhmSTcwQ2tqM0E?oc=5",
-      "published": "Mon, 30 Nov 2026 00:18:38 GMT",
-      "summary": "威剛股價反彈近5%！董座喊「DRAM鬼故事太多了」直言明年供給仍追不上需求  Yahoo股市記憶體利空太多？ 這4台廠入手時機曝  Yahoo新聞美台韓記憶體股反攻！南亞科直衝漲停 威剛董座駁「鬼故事太多了」  Newtalk新聞威剛董座陳立白：DRAM 明年仍短缺 NAND 報價將短期震盪  經濟日報DRAM漲價恐提前反轉 為何阿里巴巴、騰訊成變數？  民報",
+      "title": "龐皮歐籲正式承認台灣獨立！嗆北京：生氣就去看心理治療師 - Yahoo新聞",
+      "link": "https://news.google.com/rss/articles/CBMiggNBVV95cUxPQTlFVXJqMmt4VG43QzdWNXdZWWp5b0tvdFlLSkhFRmpYejBkVHBCQm04MXIwRm11M0FQZXNibnBBcE44Q0laYmxIQ25ic0xnbC04ckJQYU0tTUV3X0NmV0ROU0s4X1U1YURSOE41bVRrVExzZHcybS1mLWw2aWlqQk0tQ0pCWVJpRkNPUnp4MnUyVWNlX3g5cmFjRFExZENjQ2RNbXRKOXlpeDZ5Q3o2QndHT2tpVmdSUlhpcGZ5aTBaM3pDaUtxN0pUWkVZVFVLaEdPTzJoM2xyeDJQa0ZVam8tVUVfbkp0ZjhJZ0ZHNzR0SlZ6UV9Pc0NGU1gtdTFWcEtkWHVwbk1DV1QzLXctQk51ZExlYzM5Sjl2ZkJlMTVVS1FxZ2pCOXlsQlRGcUxVdzFienoxRVd1TjlNdmZYeVBYajF5SG1VbGgxdTFWSERDZWVpeHVObHlWWnFiTkxNS3hEQmxYNWpGLUdWc2FmMzJRbm5MZlVZcU5CUXZwRXk5QQ?oc=5",
+      "published": "Tue, 01 Dec 2026 02:26:15 GMT",
+      "summary": "龐皮歐籲正式承認台灣獨立！嗆北京：生氣就去看心理治療師  Yahoo新聞蓬佩奧籲川普放行對台軍售 促正式承認台灣  Rti 中央廣播電臺討論牆 | 蓬佩奧喊話川普 籲承認台灣是獨立國家  LINE TODAY促川普承認台灣是獨立國家、放行軍售蓬佩奧：中國玻璃心碎去看心理醫師| 政治  Newtalk新聞頭號「反華派」蓬佩奧東山再起 考慮角逐總統 當年亂港黑手籲承認台獨 | 時事熱話 | 國安專頁  巴士的報",
       "source": "Google News Global",
-      "display_time": "11/30 08:18"
+      "display_time": "12/01 10:26"
     },
     {
-      "title": "西班牙總理桑傑士承認敗選中右翼人民黨與極右翼席次合計過半| 國際 - 中央社 CNA",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE84NEo0eFI1aHRQQ19ndWJINlFpTWkxNHliT1VXN2p2Z3ZZSXBrX2F2UVdRY2ZscXlCUzZTSVlHOHplbWczNW51M3c5MXNWc08zQmlpNmxuUm16YUMtQjFn?oc=5",
-      "published": "Sun, 29 Nov 2026 22:58:00 GMT",
-      "summary": "西班牙總理桑傑士承認敗選中右翼人民黨與極右翼席次合計過半| 國際  中央社 CNA西班牙大選變天！右翼大勝將終結桑傑士8年執政 川普叫好  UDN西班牙變天 世界領袖恭賀右翼與極右派勝選  Rti 中央廣播電臺西班牙大選中右派與極右派贏過半席次 左翼總理桑傑士承認敗選 | 中央廣播電臺  LINE TODAY西班牙國會大選變天右翼保守派「人民黨」宣布勝選- 新聞  MoneyDJ",
+      "title": "台股早盤漲逾500點 台積電漲15元 - Yahoo新聞",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPWmJjczhKRzlqNVN3bWJRWVo0SFMwV0g1clE0VkI5ZE4tMnB2N3NhNW1USUFzSG9CaFJ6YkhIaEpnaVB2eDhsS19ISWVSZl84cWl3bjFyUUxWUFlCQ1JOT1pjNmMyMjcwb2RncmV4N01paUJjaUFXRUdwM3VKWXcxanZ2VmN0RW1yMmRsTHBiaTJ4dTQ1MFBVT3ZJZVkxRnlYWWx2RFBhTHozTVFEQXFtZjF6bHJBN3JLZDlrdy1oUDgxWnNqcUMzaVlpcmFPeTJyVXVEWC1VMWI3Qi00clQ3OVl1Vk1XbkZ3U0dr?oc=5",
+      "published": "Tue, 01 Dec 2026 01:39:40 GMT",
+      "summary": "台股早盤漲逾500點 台積電漲15元  Yahoo新聞台股早盤震盪漲200點緊盯黃仁勳國會約談結果| 證券  中央社 CNA黃仁勳回鍋救全球　供應鏈：跟著輝達走台股上5萬  ETtoday財經雲黃仁勳回鍋AI行情有救？許博傑揭5大止跌訊號、2027年持股汰弱留強攻略  TVBS 健康2.0台股重回月線聚焦法人布局股- 日報  工商時報",
       "source": "Google News Global",
-      "display_time": "11/30 06:58"
+      "display_time": "12/01 09:39"
     },
     {
-      "title": "川普經濟顧問：若先進 AI 晶片真流入中國 將加強出口管制 - 經濟日報",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0tSlhXZF9lVnNCbHQyNFk4OUg3UnpDc2FzNHBRUWN4enRQSDNtR2RMREdZeTRKTVQ4SW5MRVBBQ2Q0NjVQOVNIOUpndjdXR21SWDh6VjYyYUV0d9IBX0FVX3lxTE1UbkFZNnJfdEotdTMzeUJyQ3pHZ0xoTnI2UzJtWjZHTDdsQk9CVlI5RXdzWnd4NXhBM1NoZFBsQWhkVnJHeS1RZFVMXzZqODlQX1I5UmZGN3EzWndPUzJJ?oc=5",
-      "published": "Sun, 29 Nov 2026 16:19:49 GMT",
-      "summary": "川普經濟顧問：若先進 AI 晶片真流入中國 將加強出口管制  經濟日報AI殲滅戰！ 美國下手越來越重 謝金河：輝達獲利恐打折  Yahoo股市白宮國家經濟會議主席：若證實最先進晶片流入中國美將收緊管制| 國際  中央社 CNA黃仁勳將赴國會受詢 川普經濟顧問淡化國安風險  Rti 中央廣播電臺NVIDIA東協出口陷不確定性 ASIC陣營目光鎖定「台積產能」  DIGITIMES",
+      "title": "美股｜AI交易熱！4大指數收紅 Anthropic狂飆近16％ 台積電ADR漲逾3％ - 工商時報",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBaM2FiMWdPWkRvbnVOampfaFFuRmpzQ2FzT3ZCZ3gyMG40bUhiQWh5VHZ0clgzbnVrREcydlR3elIwMGNLemhIdHJidTdEVDV6eVI5cllveHgxV2stTDZB?oc=5",
+      "published": "Mon, 30 Nov 2026 22:31:00 GMT",
+      "summary": "美股｜AI交易熱！4大指數收紅 Anthropic狂飆近16％ 台積電ADR漲逾3％  工商時報走勢大脫鉤！費半狂飆2.74% 台指期夜盤逆勢下跌  Yahoo股市〈美股盤後〉AI股強彈難救11月！費半漲近3%、Anthropic飆近16% 標普寫3月來最慘  鉅亨網美股續強！費半早盤漲2％ 台積ADR勁揚近4％  自由時報美股重點一次看》輝達暴漲、英特爾反彈！哪些適合逢低買進？  Newtalk新聞",
       "source": "Google News Global",
-      "display_time": "11/30 00:19"
-    },
-    {
-      "title": "本週操盤筆記：美國非農就業報告、黃仁勳聽證會、邁威爾財報 - 鉅亨網",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE41T2NpR2hqWnNyT2lLeDFqQ2tDTm5zazNwalh1WVRIVlZWckdzTWtiVzRzLW5PWi1rb0w0cWpBNlNsSmFDbnA3Y2JPTHp0X1E?oc=5",
-      "published": "Sun, 29 Nov 2026 13:50:03 GMT",
-      "summary": "本週操盤筆記：美國非農就業報告、黃仁勳聽證會、邁威爾財報  鉅亨網黃仁勳將缺席輝達GTC大會？官網撤下主題演講預告 改由副總裁登台  Yahoo股市天下財經週報：黃仁勳復職後首度面對國會問話，將透露什麼內情？  天下雜誌黃仁勳本週赴美國會接受質詢聚焦中國間諜疑雲與晶片走私爭議| 國際  中央社 CNA黃仁勳能擺脫政治漩渦？意在白宮的民主黨人拚命追殺| 世界鏡頭  聯合報數位版",
-      "source": "Google News Global",
-      "display_time": "11/29 21:50"
-    },
-    {
-      "title": "捲GB300流入中國風波技嘉發布重訊澄清：恪守相關法規- 產業 - 工商時報",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA2SUtRMFp5Z1BfYkQ0NkhwSmxmdW1oaHJzeXBIazRxWXVNcnRwb1NrNTFTWXBvYXVUYUdNYzhmWlpsYkVxUGtVOXNBYmM0VEJxU01YZkRXMjBSUWhxblRN?oc=5",
-      "published": "Sun, 29 Nov 2026 13:04:00 GMT",
-      "summary": "捲GB300流入中國風波技嘉發布重訊澄清：恪守相關法規- 產業  工商時報GB300風波技嘉盤前澄清- 日報  工商時報技嘉澄清GB300疑雲：若客戶違約將追究責任  Yahoo股市自家AI伺服器遭爆流入中國、盤中挫逾半根停板！ 技嘉急澄清：合法出口馬來西亞| 財經  Newtalk新聞《彭博社》報導黃樂走私的是技嘉製造產品 技嘉澄清是合法出口至馬國 | 信傳媒  LINE TODAY",
-      "source": "Google News Global",
-      "display_time": "11/29 21:04"
-    },
-    {
-      "title": "蓬佩奧籲川普放行對台軍售促正式承認台灣| 政治 - 中央社 CNA",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1NZEx3NFZDYnUwdGllTnR3NU1QOHNnT29kRHgtc3dfaEVuOFowTHFleXFkX2NtNmMzZDdVbVRnb0VjWVoxRkt1QWJpVWpTUEpPVzRERll0cl9TUm5OMUFR?oc=5",
-      "published": "Sun, 29 Nov 2026 12:11:00 GMT",
-      "summary": "蓬佩奧籲川普放行對台軍售促正式承認台灣| 政治  中央社 CNA促川普承認台灣是獨立國家、放行軍售 蓬佩奧：中國玻璃心碎去看心理醫師  Yahoo新聞龐皮歐促川普正式承認台灣 嗆中國「感情受創就去看心理治療師」！  自由時報龐培歐接受專訪 籲川普放行對台軍售  UDN蓬佩奧喊話川普 籲承認台灣是獨立國家 | NOWNEWS今日新聞  LINE TODAY",
-      "source": "Google News Global",
-      "display_time": "11/29 20:11"
-    },
-    {
-      "title": "全球股市短線波動加劇 台股評價回落 中長期投資價值浮現 - 民視財經網",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA5NzhFMm1tUWxJOFhnS1Bfa2dGSE80dDVlVDB5RkJDdHR5aGJxNFhyTU5fZGNPY1dIUjFPZnlLNmNxTGp4V3E5XzR0X2FObnloejJvZC00cHdXaTQ0TGVaVVQwX0VLdw?oc=5",
-      "published": "Mon, 30 Nov 2026 09:31:23 GMT",
-      "summary": "全球股市短線波動加劇 台股評價回落 中長期投資價值浮現  民視財經網",
-      "source": "Google News Finance",
-      "display_time": "11/30 17:31"
+      "display_time": "12/01 06:31"
     },
     {
       "title": "金正恩將訪華，中方首次定性為「國事訪問」 - BBC",
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9DdDBTNmtIb2NiQlNkbU05cGV5NmdWbkVwVXF2U01iaVg2MzFUZEYwdDZLa0ZtUEpmREZ1NUxXTnpfT2xFWjN3cjFhYVNscUNocmlKUFNhTE9ydzVXa19HS2ZYZ1E3eTTSAWxBVV95cUxPOGQ0NTlEdzh1a2ZlS2pIM3dKT3c2NDF2ekJpNVB4Y2JScHI5VTVNS2F3cXNDWHpWbzF2ekVXNm1RVEZ2NGJ6WmhEYzFqOFBrRWpJTjc3M3MzUEVZTGdxR2F5WmxhYnBxbUctMk0?oc=5",
       "published": "Mon, 30 Nov 2026 08:13:53 GMT",
-      "summary": "金正恩將訪華，中方首次定性為「國事訪問」  BBC中共：金正恩將對中國進行國是訪問| 兩岸  中央社 CNA金正恩將訪中 分析：透過習近平向美表達不放棄核武  Rti 中央廣播電臺川普在深圳等不到金正恩，習近平卻在北京迎來「習金會」！學者：為何美方放軟姿態，平壤還是轉身靠中國| 李忠謙 | 新聞  Storm.mg中國外交部：金正恩訪中將與習近平會談  經濟日報",
+      "summary": "金正恩將訪華，中方首次定性為「國事訪問」  BBC金正恩首度國是訪中 學者：習近平秀雙邊友好 欲占據對美談判優勢  Rti 中央廣播電臺金正恩訪華：專列預計下午抵達北京  Yahoo新聞今年二度習金會 為見川普鋪路？  UDN習近平甘當金正恩「靠山」？韓媒擔憂「北韓擁核」已無人關注，各界緊盯金家公主是否現身北京| 李忠謙 | 新聞  Storm.mg",
       "source": "Google News Global",
       "display_time": "11/30 16:13"
-    },
-    {
-      "title": "荷姆茲海峽恢復正常通航成「最不可能情境」！美國武力攔截、伊朗反覆襲船 - 鉅亨網",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBmQjV0SWJJUk9HLU9fRjBqMGhPTUpZX3lMQ29KcVRvM29oNWJGa0ZvSm5adkcxdFpMdjktbGp0bEZ2N2VpeVJ5NmwzODhidUU?oc=5",
-      "published": "Mon, 30 Nov 2026 07:12:21 GMT",
-      "summary": "荷姆茲海峽恢復正常通航成「最不可能情境」！美國武力攔截、伊朗反覆襲船  鉅亨網伊朗宣布「持續」關閉荷姆茲海峽美軍稱擊沉布雷無人艇| 國際  Newtalk新聞美軍打擊違反伊朗封鎖商船 德黑蘭誓言突破禁運  Rti 中央廣播電臺美国封锁重创伊朗经济 总统坦言“没钱了”(图)  CMoney美軍炸毀伊朗海上無人載具 挫敗荷姆茲海峽布雷行動  自由時報",
-      "source": "Google News Global",
-      "display_time": "11/30 15:12"
-    },
-    {
-      "title": "MSCI生效！台積電最後一單灌3萬張收漲百元　台股飆1811點史上第4 - ETtoday財經雲",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBRY0FQa0dpZ04yMVF4T2NJc0huNEh2ZG1yR1RkMVZIRlFiVDgwY0lMNjdfMGJOd1ZnbGFrWkNxV2g1UndSOWEwMXdNN3Z0eDVVZ3fSAVBBVV95cUxQcDMtcUxvVEpBQVF2M2dOd2xHdEREZVdlZ2YtRWhQZEpkUy1ET2UtT2JsaENjLTNVRzJEU0F4MllTbXNtZUIzV2RzWkhTNElGMA?oc=5",
-      "published": "Mon, 30 Nov 2026 05:36:00 GMT",
-      "summary": "MSCI生效！台積電最後一單灌3萬張收漲百元　台股飆1811點史上第4  ETtoday財經雲選後狂飆1811點絕地大反彈！台股寫史上第4大漲點 法人點名4大族群  Yahoo股市外資終結連12砍台積電！回補3664張　9檔金融股進出兩樣情  ETtoday財經雲台股狂飆逾1800點 合庫證：行情將轉為「產業與個股分化」  Rti 中央廣播電臺外資連10賣終結轉買 掃貨3檔主被動ETF、大砍3檔金控股  鉅亨網",
-      "source": "Google News Global",
-      "display_time": "11/30 13:36"
-    },
-    {
-      "title": "台股「ai長龍」還能走多久？愛山林祝文宇示警外資賣壓未完 資金恐轉向房市 - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMi6wNBVV95cUxQamlxMXFfNEx0MGNTTVZlR2dGZGhDa3dabExwWWd0bFhzazJXS3ZOOF9zX28yRWgzMlpra3FDMzlCRU5WMk96UmUwZ2JLYktLek9rbDFoQjkyY3F3SVk1UWY4OFN1MWF0cUJmWmtfM184clBCSEJ4THYzZVNCU1NXM1VPUjlFV3dRRVNvZGVkQjdRcWlBeXVDeEJHa1Npekd1XzdMS1lMYkwtNTNmUkk3djdhZ05hbl9iUlRaMWlHUlQ0cEJ5XzdsTXZNLUpDRlludVpFZ3BVZ2ZmcVUzVGJWYXZ0RG9jU2o2ME13Q1N5dFE1LXI1QUpSMEdaLTJNa0o5MFBCQkg5M016VzA1SU91c05IS2VZQW9JSUw1bHlQalFxeFFldF9jSmdDM2YwdDkxT0k3eTBfYVZHWENSdEt2Y2xWT0xaZGN1dElndVU4VHNuY3A0YXpoSmxIamd6bzM2SVZDS1NuLTRJTDBJY0tSSGl5Q3VoSnQzTWZzTFRFZVVtUUR5b295dG1pTnpEb0JJWVBDYnB5RWJIRVJlZktwMjE1N29sTXNLT0NkSzV6eFN3MWVwWlFXZmwxRWQyd1JvOGN4VGtkaG83RzNYNC1vZi1LaFcyUF8wUGtBNEc0ZlM4Z1JfS0NrdWN6NA?oc=5",
-      "published": "Mon, 30 Nov 2026 04:11:07 GMT",
-      "summary": "台股「ai長龍」還能走多久？愛山林祝文宇示警外資賣壓未完 資金恐轉向房市  Yahoo股市",
-      "source": "Google News Finance",
-      "display_time": "11/30 12:11"
-    },
-    {
-      "title": "Windows Server 2028 - iThome",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1UazFaRjd6RG9waHJZRkVvWnRSVzF3LXB2eEhibVJtWmFoa2JNdHV2eGljLTZZMzBTVnhEOElFTXJMTmVsQWlWNHQ3NkVFSzZEZ0IyWmlERXRsN1lERE5F?oc=5",
-      "published": "Mon, 30 Nov 2026 03:10:36 GMT",
-      "summary": "Windows Server 2028  iThome",
-      "source": "Google News Global",
-      "display_time": "11/30 11:10"
-    },
-    {
-      "title": "GB300流入中國風暴延燒台股狂飆、技嘉股價卻垂淚- 證券 - 工商時報",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9LaURSZWZuaFJsbkkwaGZ2T0daWWNaaDJENktOX0NEVEpXUjlXMFlHcW00QTJ2Tm1HYVU5Q3VoV1ZJeXNoc0tZUzlCRFJNc3ZVTEZEYjY0MjQ3VnZOaTEw?oc=5",
-      "published": "Mon, 30 Nov 2026 01:23:00 GMT",
-      "summary": "GB300流入中國風暴延燒台股狂飆、技嘉股價卻垂淚- 證券  工商時報技嘉捲輝達GB300伺服器流中疑雲！急開記者會喊「我們也是受害者」  Yahoo股市最古老間諜手法中國深諳美人計| 黃仁勳回歸輝達| 全球  UDN技嘉疑捲入輝達晶片流入中國疑雲 吳誠文：會配合美對晶片管制要求  自由財經輝達GB300疑遭轉運中國 技嘉：合法售予大馬的樣本機  公視新聞",
-      "source": "Google News Global",
-      "display_time": "11/30 09:23"
-    },
-    {
-      "title": "台股拚甩尾衝刺年終行情 短線挑戰「黃仁勳辭職壓力區」43,500點 - 經濟日報",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBTVUdXSno1d25ZTzF6UnBrQzJNbExhaXRNUjNGdHBNN2VzM2wxR25aY2JPR1dMYW1SMnBsRmkzNjFnZXFVZTRXczk0X1JrcDMtNVpDSmJ4Vk9vd9IBX0FVX3lxTE1uNlg2UGJLOHN5cDJDMHBDTXBKcnpQS2cwTjU0V2ZWMUhXaVVJUnE3bTZZT2RYcDhCRGd1clhwT0Y5ZE9EQVFjZkMxVUZpSkk2OHRCbjJrNlFxS2VEaVR3?oc=5",
-      "published": "Sun, 29 Nov 2026 17:26:58 GMT",
-      "summary": "台股拚甩尾衝刺年終行情 短線挑戰「黃仁勳辭職壓力區」43,500點  經濟日報選後「外資回頭」時間曝！周代運揭「台股翻多」關鍵  Yahoo股市選舉噪音落幕！ 分析師曝「黃金低接點」：2族群迎補漲行情  東森電視選後變數解除 但今天大漲不能追 要等一訊號才能買  鉅亨網年底作帳行情 法人看好選後台股  自由時報",
-      "source": "Google News Global",
-      "display_time": "11/30 01:26"
     }
   ]
 }
