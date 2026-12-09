@@ -1,173 +1,69 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "news": [
     {
-      "title": "台股震盪翻紅！哲哲曝利多「最壞時期已過」 點名這3檔：抱緊別怕 - Yahoo新聞",
-      "link": "https://news.google.com/rss/articles/CBMihgNBVV95cUxOQ3M2T3JsQ1gxYkdyaDQ0clBEZEJGVTBrUGh6My1VX1ZmdHZFVEVQcE1QTXFvQUhaT3Z6ZVdvcm9rQzVTSFpXQU1QMFdTNklscGtoNlRvTV82X3J4UVdPVEFwbkZRbXVQQmljNEVNSzhNZkFTMTFlQVZFNk9YZm1fUklVaTFWeEZrSFRpb3Z3LXpINHk0RTM2THZiSjdvNThZWkdQNlBfQmtud0Z4TFBwR0lTQ2I3UWl4ZUxma3k5SEJ2dEtiNFNwVDhxY3RBTDE1NkM0dWRNTmFueWJMdjV4NTF0RVZIRnVCX3lPWHJUZ25wS3d6SW9lQ1FabUhsY1d0X3NmbHZ2aGFQcXNJWC1VUEUyV0I2SmpWYnp1aU4zYzFsNTdZaUhiNEZwemZUSXRqbExTQVlsMGxGLXZYNzdLQU1WbjB3Wmk4V0hERjEtTW03dWlZa2NNNG5VRU1Ebkp6eE9JaThuZENXT2lVQUlXVmdhMHppZnl2ZjNqTDYwTVM4V3hOZEE?oc=5",
-      "published": "Tue, 08 Dec 2026 14:45:00 GMT",
-      "summary": "台股震盪翻紅！哲哲曝利多「最壞時期已過」 點名這3檔：抱緊別怕  Yahoo新聞3萬9站上又滑落⋯台股千點震盪收漲90點！低軌衛星逆風升空、工業電腦連環亮燈｜Yahoo財經掃描  Yahoo股市國家隊進場硬扛大盤！前10大護盤名單曝光「急敲台積電6,881張」敬鵬、第一金緊追在後- 上市櫃  旺得富理財網倒數48小時！輝達將交財報 台指期多空對峙 | 期貨市場 | 期貨  經濟日報69萬人鬆一口氣！外資提款249億元 逆勢敲進「這檔」5.8萬張  三立新聞",
+      "title": "記憶體大廠一業務毛利率達100% 目標價曝 - Yahoo新聞",
+      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPeDg1ZHFOT3pRRks5d1VDLU9hSEs1R0o5NjBHbm5zcHBIZDlObXdvbGNiOTM2ZnVpU3ZTOU9nVnczc1RrYld4emRSVWlmdmZJcTkxdmc4VzRNVm1MbGRMS0ptZ2RRbHN4d2M4YUM2OGM0WWQzaWVob01QWVlaQmFjRmxTbm1ISVh3Nk5rVzZZOHJIVEltcHZ2NnNCUkNxdm1pNjNmLXFidV9UQ3BDM19yQm01c2NWYU94YUtWRUF1Z2lWX0N3TkdIU2s3VVN0YmR3dUp2dTV4ak5vLW5XanFCcWRiVDdmRVFyX3g0MDNlSkw5aEpYdTdJNG5fSzh1TmE1bkFFUk9IVjVZWkYxNWc?oc=5",
+      "published": "Wed, 09 Dec 2026 14:05:00 GMT",
+      "summary": "記憶體大廠一業務毛利率達100% 目標價曝  Yahoo新聞寫病歷、接電話都能賺 群聯搶食地端AI「黑洞」商機  民報群聯11月營收年增330％ 潘健成：明年AI需求依舊強勁  自由時報群聯潘健成為股價抱屈 看好明年NAND Flash續缺  UDNBIS管制加速「地端AI」成長 群聯潘健成：已在準備2Q27訂單  聚財網",
       "source": "Google News Global",
-      "display_time": "12/08 22:45"
+      "display_time": "12/09 22:05"
     },
     {
-      "title": "台股震盪千點終翻紅！郭哲榮曝重大利多：國安基金擴編有望上看2兆 - Yahoo新聞",
-      "link": "https://news.google.com/rss/articles/CBMipwNBVV95cUxQZXVOcGFVSm04RW1qMXdQVU9NNXBZWVRUV19DSXVhTDcxSmdNRDd6LTRDVzZYS3dScmNHbExKcEFaQVR5VUtnbjBJQXlOd3psMmxaTUJ2eWtxaUNsVjFUNXJ0X0h4VDRhSi1sVzliWFJkbkxYMm1iV0FtdXZmaGhoMi01aHpOUUlLaFc4dDVwZVFZMGh2cDJ1UkpicXFBRXVpZDRTb2hsdzNFTlQ3d0NSZzluTFFzNmkzbGFZTlVpQU40UEh5TjdMX1A0RjhjU3hXVHVYOGdwcE9tSDgzUWpwVHIyRk4wXzZEX2RTNlRkQ2xHY1YzQW9YOHhMX3lRVHdOUzRIM1ltNnVkMG5yY2lELVZFMHhxdmxneGJuRThlN2ptSWJ0YlFmbHlHMWFZeU90SnlwOFhYbE9Na3JMV0ZVRTBUVHR1aFBkLVJZVFlfcnVsUUJPa2UwSnVkYmdXeUpIT3lkeTNPOS1qWmlkMGlFSzVLaTJjNUhJWWdVVU9RWE1ycDlzaXlGbU9weVR6UU9kUG1YTktSLWJ4bkVpQzctcmhBVllpUVE?oc=5",
-      "published": "Tue, 08 Dec 2026 09:13:51 GMT",
-      "summary": "台股震盪千點終翻紅！郭哲榮曝重大利多：國安基金擴編有望上看2兆  Yahoo新聞國安基金：全力維持台股穩定 沒有縮手情形  Rti 中央廣播電臺「32檔」法人喊注意！衛星、量子、資安成新戰場  三立新聞台股失守年線、雞排發定了？哲哲：國安基金大利多 護盤上限拚2兆  Newtalk新聞國安基金擬擴大規模 朝野未達共識、14日先開公聽會  公視新聞",
-      "source": "Google News Global",
-      "display_time": "12/08 17:13"
-    },
-    {
-      "title": "美股23小時交易上路：台積電盤中多了美國報價，台股是否跟進延長？ - TNL The News Lens 關鍵評論網",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBXZWMzU01CV2RyVnhSQ1FMZGdkNExrYWNXT0hyMmk0bWZHMjJfTDYzbVV5YVJUcnlZb3ZZWThHM2p3Y3M0RmJqMzRCT0hHRUU3Z1JfMg?oc=5",
-      "published": "Tue, 08 Dec 2026 07:31:00 GMT",
-      "summary": "美股23小時交易上路：台積電盤中多了美國報價，台股是否跟進延長？  TNL The News Lens 關鍵評論網Options為全美股票市場提供23×5的市場數據覆蓋  Yahoo股市美股交易邁向全日盤 元大期貨熱門美股CFD同步延長  中央社 CNA交易活動超預期…亞洲投資人歡迎美股延長交易夜盤成了先行指標| 全球財經| 全球  UDN美股啟動「23/5交易」新模式 對台灣投資人可能有何影響？  公視新聞",
-      "source": "Google News Global",
-      "display_time": "12/08 15:31"
-    },
-    {
-      "title": "華裔廚師紐約遭踩頭致死！川普曝死者在台有親屬 怒批13歲嫌「畜生」 - UDN",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9aX1lad2RtbkRnVk16MlZ5VktJNWZwRVBFcVZlSFdmNFRyS2xtUzI2dWNDV3VBUl9XTTRVR2dnREdBUDVyU1NYMlRQVEp4bWpa0gFWQVVfeXFMT0NfclQxbVNGU1o0d2trYS02Q0FoQVVjUVY1c19tTEIwYS1RNTlwU0VBV2ZJOUFlQVR6N0JTbEx4ai13SU1OTUZlVGlydWpiV0c1cEZVZkE?oc=5",
-      "published": "Tue, 08 Dec 2026 07:30:15 GMT",
-      "summary": "華裔廚師紐約遭踩頭致死！川普曝死者在台有親屬 怒批13歲嫌「畜生」  UDN紐約再爆仇華攻擊！非裔女暴打華裔美甲店女老闆 退伍軍人相救也遭殃  Yahoo新聞華裔廚師在紐約地鐵被青少年打死| 話重點  LINE TODAY中國廚師紐約地鐵站遇襲案 川普曝死者在台灣有親屬  Rti 中央廣播電臺華裔廚師梁傑財遭毆打致死 最小13歲嫌犯升級為謀殺罪｜20261208 8點新世界  公視新聞",
-      "source": "Google News Global",
-      "display_time": "12/08 15:30"
-    },
-    {
-      "title": "台股崩跌！他手上「握2檔ETF」超安心：一點都不怕看盤 - ETtoday財經雲",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0weDBRY3ZMQjU1RmY4alJTRmM1T3lqR05abmtzWjJfNFFzcTZNODNJOXNEUFNzdy1lYlNsektXWW15RUhzNm5aSl9USlMzMXBRanfSAVBBVV95cUxPY0hOQUR2NUpidDM0aFNYeXVXdXF6X25vOVJ3NGhvSDBKTEJqYXVXZ0RfdzExQ3pSaG03T2RLTEdqQm5qXzdFMEwwd0puLWNfZA?oc=5",
-      "published": "Tue, 08 Dec 2026 04:20:00 GMT",
-      "summary": "台股崩跌！他手上「握2檔ETF」超安心：一點都不怕看盤  ETtoday財經雲台股盤中暴跌逾600點一堆人不敢看盤？專家揭「真・眼不見為淨」絕招  Yahoo新聞0050股價測91元、0056又破46元…怎麼抓買點才能抱緊？施昇輝給「一公式」秀對帳單，安心進場沒在怕  今周刊拿特例否定投資通則是大忌！周冠男點名0050、006208 喊話散戶：長期買進才是正解| 存股族愛ETF | 股市  UDN他「0050 ALL IN在112元」崩潰問年前能回本嗎 釣出苦主：我買的更貴  三立新聞",
-      "source": "Google News Global",
-      "display_time": "12/08 12:20"
-    },
-    {
-      "title": "黃仁勳復職爭議持續發酵！輝達總法律顧問183頁證詞曝光 美副總統籲強化晶片出口管制 - 鉅亨網",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5za2VkZGUyWERLd2Q5bUFqV3hTZzlRdTFkQWUzdnllSVRCZ21XaXNzejZaR2JZdnFLS1F0UDV1QWRNckZLYjFVY0x6Mnp0VTQ?oc=5",
-      "published": "Tue, 08 Dec 2026 00:22:09 GMT",
-      "summary": "黃仁勳復職爭議持續發酵！輝達總法律顧問183頁證詞曝光 美副總統籲強化晶片出口管制  鉅亨網輝達要求華碩、仁寶暫停出貨？龔明鑫：美方沒通知  ETtoday財經雲輝達有要求我國伺服器業者暫停出貨？經長回應了  UDN經濟部擬擴大高階晶片出口管制 龔明鑫：查出違規轉運將嚴懲  公視新聞輝達醜聞延燒 美國會加速推3法案強化晶片出口管制  Rti 中央廣播電臺",
-      "source": "Google News Global",
-      "display_time": "12/08 08:22"
-    },
-    {
-      "title": "黃仁勳稱不知Megaspeed遭禁售又被打臉！輝達法務長證詞曝光 揭禁售決策時間 - 自由財經",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBHUWY3ZmxFSXBWZjJUMXpRMlNVWDMwTlA4ek9teHUwN2NkYlRncUc1cnpxbElDM1RiS2ZqNW9Lbi1XS2dReWxnYjR2d1hzQXU4VDZ2dWdsWDJ1b0pqSmVj0gFkQVVfeXFMUFAwSEJVRlhmUDFFNU1LWDM2Q3V2eFhSZmt4QjRfampDdTNNU2NFb2ZDUk9TcUZKR0sxWmZUeW5MMko0c2VzeVVHdDRIMU5meFUwZlBnZkNJZG5UQ0ZoUjJwbXFZQg?oc=5",
-      "published": "Mon, 07 Dec 2026 23:54:38 GMT",
-      "summary": "黃仁勳稱不知Megaspeed遭禁售又被打臉！輝達法務長證詞曝光 揭禁售決策時間  自由財經再發文挺黃仁勳！川普讚輝達「全世界最重要的公司」  Yahoo新聞再掀疑雲 黃仁勳、輝達法務長 證詞有出入  UDN「不知道黃仁勳在想什麼」，輝達法律顧問證詞8大爭議  天下雜誌黃仁勳慘了！外媒揪「5大致命罪狀」 輝達恐一起陪葬  自由財經",
-      "source": "Google News Global",
-      "display_time": "12/08 07:54"
-    },
-    {
-      "title": "台股開盤不妙？特斯拉合併破局摔逾10% 台積電ADR重挫 - 壹蘋新聞網",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPT0JuU2loaDQzVDJ0blR3SzBLb2JYX2RMbkxXdk1LaDdEd2Rlak94YURpWURzWUs4MG91bGRIMS16dlJ5OXY4MFBkcGxyOGpka2Y0bVd6blh0N2tZSDJhc2FIbGNtdndBOElLOXZJRE5kcm5ldEc1MmMzR0JPZWlGdURB?oc=5",
-      "published": "Mon, 07 Dec 2026 23:34:00 GMT",
-      "summary": "台股開盤不妙？特斯拉合併破局摔逾10% 台積電ADR重挫  壹蘋新聞網",
+      "title": "今年股市「一波三折」 6檔台股ETF受益人增！ - 民視財經網",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5wQWZKQ0hCZFhxSjVEaF92WmlEVFVHUngtU284dTBEZzVDWXI0YS1IM1FMWUJKNXJjeEczRUdwcUE0ZHpXLTd1TkpzZUNtUmdiaElNdEpWNWVuYzJ1Zl9YdUI1cDd5Zw?oc=5",
+      "published": "Wed, 09 Dec 2026 11:33:31 GMT",
+      "summary": "今年股市「一波三折」 6檔台股ETF受益人增！  民視財經網",
       "source": "Google News Finance",
-      "display_time": "12/08 07:34"
+      "display_time": "12/09 19:33"
     },
     {
-      "title": "台股又殺盤？綠光開場死守3萬9！台積電下探2105元、鴻海、聯發科、聯電全走跌 - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxPSTNiZ0ZSN2Q5RHAyQUZfenRtOThydWlVaC1FUWkyRDlPZlAtb19ZXzlWZFY2S2ExUHNJNWdPdnJLTGZXTV8wN2gwTTFWZWp6WmNPSzZwaGRfOW0yM3pKYmNCc0JOSTMxSEMxYnpQNHpIdjcyN3JSNjZrVmJvN0w1MHBoSXIwUnEyR1ZoRkNFUUg1RFp5Q1R4eHNHZ2tmWlJpc2s3WnoyTVNLcmZRS3NOSzdTWkstaGVaUkZwcTdyMVp2eDJSVUFTSnFGNHppbnhwYnp2akRJMTBoalpOSUItRllHb3BfVEc3LWFqY1RIblBwZTZjTjJNTnhGUzdZRmNteTlqbGE0eWlVdnNRVmoxUFJkVFB0OXVtX1VSZzRPRjk1Um00dnBZSUtkOTh6dXlUUmRFd3E2cl9EbmUtUEdkU0FwWkRsMEtsbmYwMnRvWm1DQ1o1QzZpNHh5RzJNb1pQX0xBdUJZaHBxUUFmNFp4TXgyRjNWb0Z5TUlqdQ?oc=5",
-      "published": "Wed, 09 Dec 2026 01:23:08 GMT",
-      "summary": "台股又殺盤？綠光開場死守3萬9！台積電下探2105元、鴻海、聯發科、聯電全走跌  Yahoo股市【Yahoo早盤】靜待Fed決策！台股量縮跌逾400點 分析師謝明哲：多看少做  Yahoo股市台積電跌15元至2115　台股跌近300點至38676  ETtoday財經雲台股驚險收紅 野村投信看掌握三大關鍵者反受惠  自由時報不妙！台指期夜盤續崩377點 台股第2隻腳在哪？大咖法人示警 台達電、南電、富喬、京元電...10檔陷死叉 981A砍光這1檔  旺得富理財網",
+      "title": "95歲張忠謀發聲：台積電無法阻中共犯台！停產恐讓手機消失、親解為何產能外移對台灣是好事「AI得控管」 - 今周刊",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONUFsSWp0eFE4a3FBVnMtQVRPRmRHS1JwYk5mWndXRmRLeUJuT0RyNS1aWXV4Tk8xLVZBZDh5aWN4ejcwUXpYVDZkMjNqOC1CNUUyYlFxMm9GRVlPMEpTbDI3VHBpb05TSG5xTGdScE9icjYtYURxaW5tenNMb1NsYg?oc=5",
+      "published": "Wed, 09 Dec 2026 10:04:52 GMT",
+      "summary": "95歲張忠謀發聲：台積電無法阻中共犯台！停產恐讓手機消失、親解為何產能外移對台灣是好事「AI得控管」  今周刊張忠謀罕見吐真言！不認同「台積電是矽盾」 揭海外建廠關鍵：台灣缺電  Yahoo新聞台積電是台灣矽盾？張忠謀：我不這麼認為| 全球財經| 全球  UDN張忠謀不認為台積電是矽盾 直言在美設廠成本是2倍  工商時報張忠謀：台積電不介入地緣政治 核心業務留在台灣  自由財經",
       "source": "Google News Global",
-      "display_time": "12/09 09:23"
+      "display_time": "12/09 18:04"
     },
     {
-      "title": "不怕震盪！6檔台股ETF下半年受益人數翻倍 這檔大增1.8倍奪冠 - 壹蘋新聞網",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxORTFNOFQxM3ZRMzk5MW12bTVLQlhHeC15VnVqM3VXN3YxSWxNblJiUWhDQUkyN1ExYjdhanNDVzZsZTNtXzZlckwtTGl5YmIyVGZCLWpUdlJnaUV5Q251dG1SejZpVDRibi1FT1loWE44YklVcmhRRkJjSGxlWkM1RUt3?oc=5",
-      "published": "Wed, 09 Dec 2026 01:23:00 GMT",
-      "summary": "不怕震盪！6檔台股ETF下半年受益人數翻倍 這檔大增1.8倍奪冠  壹蘋新聞網",
+      "title": "台股量縮下跌343點誰還在發光？智邦黑翻紅衝漲停、聯亞及華星光雙雙亮燈｜Yahoo財經掃描 - Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMiogRBVV95cUxQSlRmMVR1ZkZFcTIwbnhqWGlMMEhsZ25OaGJNRzhQdFJ3djJJT29CYzFWaTdaVTJJSXFqNmQzd1lTZm9LamZscDhvdkk4Q1NGMUluWnBhYnBxeEVLV2NHWnBzbi16NUN3NnlrSmNTNnB6UXVBTDlqNWhCS1MxbzRZUjhqd294b21fcjNpdjhkSnZqaXVIc2VETGhQYVdSc0lqTHhKSXVTdG9KR0pQb1FiUHJVRE9zaGtfOWhla1dtM3doZDZFa3AwLWpzbFJad3IxNmFSNGxXaXhyWENFV3FlM0R6SER5ZEkxbEl4amVqTnctS2g2dUt1S3JsYTY0cWlsaGRxanVEa2FSRVRQa2tWLW9jZHFYcjk2SXRPNzhOcTZ1YlZBUmlHbXJuWUxhVV9BUjB1SlNVVmpqQnY1cGhvVk5MLXJYLTRxM0RXaXFiOUlua1p1OFdBbjQ0bWFvYVY3Vm1QSUNTSGlvWEFQaGRxU01FMU5wUzU4NUpIY196ZEVwbHJJcW5hN2hwemhBUVZfNGJLSF9rMnVHZVdLd1c1aUh3d2J2c2c5RWVLRFVhdFFtSVJISXRGMEtFdWxQa09qYjhOWlZ6T3F4cENJRW90WlRaUk5tLW9iVXJtZUY4OGU5QUVxNGJJQzRLSEJYUC02bUNiR0FmMjk5UDVVM1hGekp4NDE3OUxDME51Y3E0bW1LU2w3LV9YUHdZTzFtUVNneUE?oc=5",
+      "published": "Wed, 09 Dec 2026 09:05:47 GMT",
+      "summary": "台股量縮下跌343點誰還在發光？智邦黑翻紅衝漲停、聯亞及華星光雙雙亮燈｜Yahoo財經掃描  Yahoo股市錢沒有不見！ 郭哲榮拋「11檔」潛力股：別在低檔認輸  Yahoo股市觀望Fed升息及輝達財報 台股量縮震盪跌343點  Rti 中央廣播電臺12/10 黃金24小時，豬羊變色盤要來了！  聚財網輝達風暴衝擊AI投資信心！公司治理與估值面臨雙重考驗，郭恭克：現金與選股能力決定勝負  今周刊",
+      "source": "Google News Global",
+      "display_time": "12/09 17:05"
+    },
+    {
+      "title": "台股還能衝上5萬點嗎？資深分析師暗示「反攻力道已出頭」：昇達科、穩懋漲停打臉看空血崩論 - Yahoo股市",
+      "link": "https://news.google.com/rss/articles/CBMingRBVV95cUxPaGYwR0VrelpJRE9QNlphb2VaMjZUMXd3NXJZOEZLNGlsQnRVeVpiWU5uTkRwVC16WnBUQVp1NTFFSERDNkI2bXdESElCX1F3RTdBY01xZlA1RFd3WmNIUW5RWm0zb0dpellFemFYSm9zcGstZUhXbWgzUUE1cmZNb1luZE1FYUp2cDhWTWhIVG9WaXlOc2dFSUpFV1pOaUJucjFNWldCc0NjX0VpQWRVM2o4R3k4SFJ3b0RDeUUyU3BMS1I5WThaQ2ExRXZnaVEzYTJlY01nelNrZ2hzZ0N0blVOdTA3Y0dxLThpSEVLUnh6d2htSDVPM2VuM2NBRTQteG1HV2hJTVJ3OF9HN3ZXS2FsbG5pRi1rVjdsTFNDU0JRU2kyMFR4cVNZQ3VXSWpldHRhb1NPYlB3YVJpREtHRFNjbHg2RFpWT1UxWGwzeW5mT21vR25ZREc4YlBVR2IwY21GOVVoZy1uUU5ENGdoQzRGd2JTZnlIcGdLU1VwZDJ2YnllUjh1RmRCR1hwTmd5dXUyOF9yVjZtZXNJa2hFcnh3b0dxYzh2NGtocmVsUjc0V2Y4LWhTYUxxLXFnSTlURnc2enNqVzNpQUxrR05xLU5yZ1ViUDFWNWJBSVBYQ2dQLUNxUUhGaURpUmlHTlc4Qm5KcUV3UWNoaFFnc1QzNXM2SG84YTNMNzZ5MmV6RXFBSWFfNU05YWJZNnl5Zw?oc=5",
+      "published": "Wed, 09 Dec 2026 04:00:48 GMT",
+      "summary": "台股還能衝上5萬點嗎？資深分析師暗示「反攻力道已出頭」：昇達科、穩懋漲停打臉看空血崩論  Yahoo股市",
       "source": "Google News Finance",
-      "display_time": "12/09 09:23"
+      "display_time": "12/09 12:00"
     },
     {
-      "title": "靜待聯準會利率決策！台股開盤跌近400點 台積電跌20元 - 壹蘋新聞網",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQX0pxb25WVnF2SldvdVIwUU5UMmhHeXFnS0o3YlFJS0c3dHU2eXljbU45ak1WOTQzLU5NRHVDSkFtS3BzZEVicFdxNGZiYnFDbnFUMUZZblBVYjhVanJtTEpYZkR0eDNvY2dodU1JNmxka3dqa0JWZEgtWmo4bHYyMUZn?oc=5",
-      "published": "Wed, 09 Dec 2026 01:02:00 GMT",
-      "summary": "靜待聯準會利率決策！台股開盤跌近400點 台積電跌20元  壹蘋新聞網",
-      "source": "Google News Finance",
-      "display_time": "12/09 09:02"
-    },
-    {
-      "title": "12／9盤前｜台股添500億元活水、主動式ETF汰弱留強、大摩首選「這1檔」 - 工商時報",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE16Y0I1LVFIZDZnOERnRlR6RnZqZmdsOWxJaTVTN2k4SW9mY2hzME16OEpTMXc1d2tPdFB0TjctaXM5QTkyVk90U3FnWlhkNFF3c3hIdmJEMDF1SUhxMlpn?oc=5",
-      "published": "Tue, 08 Dec 2026 23:24:00 GMT",
-      "summary": "12／9盤前｜台股添500億元活水、主動式ETF汰弱留強、大摩首選「這1檔」  工商時報盤前／台股3萬9000點保衛戰！台指期夜盤跌101點、輝達連5黑 Fed升息決策倒數  Yahoo股市輝達連5黑法人：台股成交量續減、回探支撐壓力仍在| 證券  中央社 CNA台股盤中漲逾360點 分析師：國安基金助攻 震盪築底  Rti 中央廣播電臺台指期短線保守看待 期貨商：化解賣壓前將維持震盪走勢  UDN",
+      "title": "川普稱遭毆死華裔廚師在台灣有親屬 林佳龍證實已提供協助 - 上報",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9XR1U0bk9LbkZFVHZPSWJiSE53dXZWdTdKeHV0dWhnMkhsd2dwVHVjZVF0WXFqM25nVGM5TXFNZmM3cUM1VV9jVE9ZOXEzOHpncVVUbGpWSjhjMDA?oc=5",
+      "published": "Wed, 09 Dec 2026 01:46:00 GMT",
+      "summary": "川普稱遭毆死華裔廚師在台灣有親屬 林佳龍證實已提供協助  上報稱梁傑財被打死「沒外界塑造的那麼無辜」？15歲女嫌出庭露笑 母命警方道歉  Yahoo新聞華裔廚師之死：正視「黑人犯罪率高」的事實，美國才能面對真正問題  TNL The News Lens 關鍵評論網梁傑財Jacky Leung紐約地鐵遇襲身亡！BTS RM、周杰倫、aespa寧寧等明星相繼聲援呼籲停止仇視亞裔  Vogue Taiwan梁傑財身亡引發紐約華裔抗議潮 事件始末與司法進度一次看  公視新聞",
       "source": "Google News Global",
-      "display_time": "12/09 07:24"
+      "display_time": "12/09 09:46"
     },
     {
-      "title": "美國麻疹疫情創逾30年新高 全美累計逼近7,000例 - 商傳媒",
-      "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOOUt3Y0FjY0lDTURXVXJ6eTdDYi1wUG9wYW1RMlhaQnlRM3gzeGs4bW9Rb2NJOE5iQ1lheTVtMVlSeWtvYldtdURVaFBOdm5rbEF3OHZ3Mk5pY1lYVzk5QzhaZ1VpZzBzV19NdEhQX2ZZdWl3b1BQLWZ3RFdIZzlLUXZSNm1hYklfRmFuaXkwYlN5dmtxYWg5V1h5LVVpcFU2UVhDXy15LUxKelhMRHllRURWRWY1aGo3d3RvWnc4ZHh6X2JpaWdOQUpTMnhObTJ0WHNUSVlMeEwzd01TbjFPenJtaXA2aEE3OHFUblV3RFFIVkUtUTlRekNVZ1VfZTNCeS01SktqcHJUTVRkY2pQWUFaRzltSWpHRTROSGYybw?oc=5",
-      "published": "Tue, 08 Dec 2026 22:59:13 GMT",
-      "summary": "美國麻疹疫情創逾30年新高 全美累計逼近7,000例  商傳媒自由開講》防線被拆：美國26年「麻疹消除地位」遭撤銷  自由評論網美國麻疹疫情重創公衛 專家敲定死亡統一認定標準 | 民視新聞網  LINE TODAY美政府急尋「單一抗原」MMR疫苗：川普下令拆分合劑、法規與數據成關鍵戰場  美股放大鏡美國麻疹病例破6000例，單劑疫苗會先看到誰跟進？-許明哲的產業筆記本  CMoney投資網誌",
+      "title": "中國也有「見證者」無人機？廠商喊話年產10萬架 成我空防新挑戰 - 自由軍武頻道",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8wbms2YTVReHVTWnNkNlZsOUlVdUpObm5QU0MzNy01Zjg2YWh6TGVDSzdvU2VMZkJWX2p5TWZJaldaRllZSkQwYjQ3bU5wQnplU2hXMVhpNkdoU215ZnM3WNIBZkFVX3lxTE5uRUxKNkpjdklORDAxSTlqZFktYTJVRjBoWmh1dU1qemNadHhTZkR2SzRGUnFJQ1lKLVp4YU9ZU3NISUp1cm4yTnVLZzBIVGdtcmgtbXQwenNlYzY5S2lpRUtmV1Qxdw?oc=5",
+      "published": "Wed, 09 Dec 2026 01:30:00 GMT",
+      "summary": "中國也有「見證者」無人機？廠商喊話年產10萬架 成我空防新挑戰  自由軍武頻道美軍准將穿制服現身中國珠海航展！督導2750億美元軍售案  自由軍武頻道科技1分鐘：中國軍用人形機器人「大聖」（Dasheng）  DIGITIMES“南天門計畫”曝光，中式科幻照進現實| 科技  鉅亨號珠海航展／空軍首位00後藏族女飛官駕殲11BS飛行表演| 兩岸要聞| 兩岸  UDN",
       "source": "Google News Global",
-      "display_time": "12/09 06:59"
+      "display_time": "12/09 09:30"
     },
     {
-      "title": "政府允調整能源發電配比 學者呼籲「核電占比應邁向3成」 - Yahoo新聞",
-      "link": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxOVjBrOEFSczZLZi1TY1VQNEF5WkpxaFFhS1VKTC00eXdkZ1FuN2ltZW5uVzlqZUZaVmxPM2FvV1Nfc0ZpTmFrOF9HdENodlVMZWVNNmJ6Ujl6dzFMRWphbXFTNmxGRl9HZ2EyeksyRUxsMldIMzJPbk9mNTNkTFFTaFh1R3AtQi14cnRIQ1lvUE5LdnJVSjdVLTdPdDJaam1DbHJLMUNKeHlSdDZESjNQYi03ZlZQX0RGSUswdURmajhjaGItVTM2cUh5dkJfaTMtemRkTG1OWEZSa1UzM25TMFFpT3NKUkdVVjNNZVlfNl9Jd01Jd1FvcU1KVHlOczFFWFc2NEJWdzJEN1V5c3JmeE9QVlE0dTZDTEV4TGRkOFI3c0Roc2V5M2dlTTNiTEhEOFdLQXRVbTVRbjMxX2dRUnVwRWpaeVh6ckdFVzc2RGtrUFJoVldsZk8yVVEycFZWSGV6T0pfOVZCU00?oc=5",
-      "published": "Tue, 08 Dec 2026 21:39:16 GMT",
-      "summary": "政府允調整能源發電配比 學者呼籲「核電占比應邁向3成」  Yahoo新聞核電公投過關「重啟有望了」？龔明鑫鬆口談：核能綠電可以並行  Yahoo股市核二核三重啟同步推進 龔明鑫：綠能與核能並行、中火2030無煤有挑戰  UDN廢除非核家園 藍籲提具體計畫  中華新聞雲／中華日報20261207 公視晚間新聞 完整版（無網路版權內容除外）｜核安會強調尊重廢非核公投結果 以安全為原則做好把關  公視新聞",
+      "title": "輝達交季報 董事會有雜音 1,500億美元庫藏股計畫恐生變 - 經濟日報",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBiX2tNSHVmaXlVLWN2M2pZQS1NOENzS3dhazlVMzhMZzRvRFV4VVVtRnZTS3daUkt6aVFzc2pRRFZvTV9ycnhLeDZtZFZ5dW02ZXJrcnVONFVtZWpN0gFiQVVfeXFMTklBT1ZEUFJ4NTZvQU14eHpjZDVYcjN3U0Z3M3N1VFdpNDJyLWxwbHZlVFJ1Y2VHdkppWkx3ZGpkeXFCckNXYm85NVpPN1hKM3A1Rm5ZN3RqYlRLZmUtV0otRmc?oc=5",
+      "published": "Tue, 08 Dec 2026 18:39:10 GMT",
+      "summary": "輝達交季報 董事會有雜音 1,500億美元庫藏股計畫恐生變  經濟日報輝達財報遲交惹議！專家憂法律風險擴大：未來2年恐官司纏身  Yahoo股市外媒：輝達財報 台灣時間周四早上6點半前公布  經濟日報黃仁勳恐二度下台？輝達內控風暴延燒PwC傳擬辭任審計、22年合作恐生變- 國際  工商時報英偉達升超3% 有望在截止期限前提交10-Q季度報告  TradingView",
       "source": "Google News Global",
-      "display_time": "12/09 05:39"
-    },
-    {
-      "title": "〈美股盤後〉科技股反彈助攻 道瓊漲300點終結連三跌 市場等待Fed決策 - 鉅亨網",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1FdXNsSW5KdWFDaDhnR0ZhajhuVmdwVWtRejhjUm1SdTJXcFlnN3pkU2FhVXhwWS04c3A4dVhDb2pPaTl1RHA0dlN6ZndreEk?oc=5",
-      "published": "Tue, 08 Dec 2026 21:35:57 GMT",
-      "summary": "〈美股盤後〉科技股反彈助攻 道瓊漲300點終結連三跌 市場等待Fed決策  鉅亨網美股收盤》科技股領漲！ 美股多收紅 台積電ADR跌0.93％  自由財經美股｜靜待Fed決策 科技股強彈 3大指數齊步紅 輝達連5跌  工商時報《美股》散戶逢低買輝達等AI股軟體回神那指揚- 新聞  MoneyDJ美股三大指數收紅，輝達卻連跌兩日！美司法部解封逾25億美元AI伺服器走私案， 美超微台灣前總經理仍在逃  風傳媒",
-      "source": "Google News Global",
-      "display_time": "12/09 05:35"
-    },
-    {
-      "title": "台股量縮震盪何時落底？專家揭3大觀察重點 點名AI潛力族群 - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMiggNBVV95cUxPQ2phUFNFbGJqemNTUC1pcllWUWxzalJtVEVTdksxVDJIZldKelVXQUVDZTN3Ri1jR3FlVGtSUUxaSXdQNWhwMUxMWDRfQlJRRWJrRE5SS2lGNmtEQ2xkRUo3RDYxZ3lXZDFjMnpva0M3dkJuT1FPSUQ0cmEzVEJ1d2c2Wkw1ZUNUTXJZdmtYZnZKcWRFU19CeU96WWdWU1pRaTJDbm02U2M3NE1BMlRYS0tNTXVIZ3JYOVZLVnp6Z19VeGl3b0JnZTR4V1hvaTdua2JPbV8tN1BnSmhDNTNnZjhFZm9lazc0ajZSOEI2UE9kNjlEcldVUy15MVl3dHpYaC1IOGxCVkoydXlnS3dBNE1zMUtNN0xZNHdTeUpqSnl6Nk1EdV9BWFNrZ0kyTmlDZTU0MkM2czRPcTluOG1qbTlWd1p3eC1ORTEySzNzSDJRVXItOHdQQ3hDa3hzV0x1eDNlQ2pqc2xfX3NmdjdYdHpxdXVUaDBXV3NZYjU4ODlFZw?oc=5",
-      "published": "Tue, 08 Dec 2026 15:38:33 GMT",
-      "summary": "台股量縮震盪何時落底？專家揭3大觀察重點 點名AI潛力族群  Yahoo股市",
-      "source": "Google News Finance",
-      "display_time": "12/08 23:38"
-    },
-    {
-      "title": "荷姆茲再傳遇襲！LNG船遭不明物體擊中起火 范斯：美無意對伊朗發動大規模作戰 - 鉅亨網",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5Kc1lSOWdlNFdYOXA1enNjel84eEZSbUFmT3lnSHNFX3N3eXlDYnJ0MTdMdFMwRmxqTjFtVldDWTg3SXR1dmpUMWtFVjR5aHM?oc=5",
-      "published": "Tue, 08 Dec 2026 13:30:05 GMT",
-      "summary": "荷姆茲再傳遇襲！LNG船遭不明物體擊中起火 范斯：美無意對伊朗發動大規模作戰  鉅亨網前往 Google 新聞瀏覽更多頭條新聞和觀點",
-      "source": "Google News Global",
-      "display_time": "12/08 21:30"
-    },
-    {
-      "title": "華裔廚師遭3少年圍毆致死募款破2億！楊紫瓊被酸噤聲後低調捐82.4萬 AMD蘇姿丰也捐32.9萬 - Yahoo新聞",
-      "link": "https://news.google.com/rss/articles/CBMi8wNBVV95cUxOUGtnQlU4VDVPdE1JcFBUTTZhN1oxOHl1VmNxeXZGZlhBLTFrNjdWc2JPVkJWcU03S3hMRWpCVFp4Qy1PZTkzb3d4TzFsV0pFc25tX09DVThYMUpra1pGN3Y5UVZfN0FIX3lzbTc5RER3VzNTUG5fUDNVaGJGLWljTTRFeFdYRmxZZERDRFRJVzcwUmQ3OVdBNVhzTzdPVVJXbDVKS25STFpVQjZtazVsbEdUbW9aeVVxenBuVXNic2Q1TkpWX0w5a2Q4SWdlRmtGelNheVFSd0NrT21qcHEzMDY5cGZENTdHSDRPZDctMlFmTTNDbkpyemtqMXU1eC1PV1hPNVNKOGZwYXNWRlpwMFprTU4wcXZzVnk0MXduWk1SUU9Xd1FQRTMyckg5TW1ZTTRIYUluN0dVTDBXeVJlV0RiS1JOaUZFZ095SEVXTUhpNjFocU1lQkV5aVZkaW10aEs2TW1ldlptRGhIZWhWUFktRE5FRk5iNlAtQ1pKWmR0ZXJkLUx2amdDLVBrTnM0dnBwZ1F1OHpzV1FvWVlpWnFFa01ZNXJKZ2VHcGQxZHoxdUZGMWlyWTRGaWY0NnRvMDZQOTNzRUhJaVRBN1JxSF9MMTUwZ1M1RlhKYWV1eVpmNGRCdXZ6M1dxYU4wVnZwZkVj?oc=5",
-      "published": "Tue, 08 Dec 2026 10:52:00 GMT",
-      "summary": "華裔廚師遭3少年圍毆致死募款破2億！楊紫瓊被酸噤聲後低調捐82.4萬 AMD蘇姿丰也捐32.9萬  Yahoo新聞華裔廚師紐約地鐵遭圍毆慘死！傳台灣提供家人協助 外交部回應了  Yahoo新聞華裔廚師慘死！母竟護航涉案女兒「只是自衛」　抱怨照片在紐約瘋傳  三立新聞華裔廚師梁傑財遭毆打致死 最小13歲嫌犯升級為謀殺罪｜20261208 8點新世界  公視新聞為何川普為梁傑財發聲？紐約地鐵慘案或讓他想起母親遭遇- 國際  工商時報",
-      "source": "Google News Global",
-      "display_time": "12/08 18:52"
-    },
-    {
-      "title": "輝達有要求我國伺服器業者暫停出貨？經長回應了 - UDN",
-      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE43UW9va255VTVTd3ZBRE1vdTdfTEpXb2xURDZxTHJGc2pPcFFZQjZYNHB3WThELVk3dU8xVGl3YXkteTMtbk9XcGtLclhXemVV0gFWQVVfeXFMT3lJeV80c21ReE43dER5dkM3UDBsRmppeXlpb2JMSnlBLV9nMGVWS2hFLWk2S0pMS2lycEFSUWxyUHc3aEl2d0NGSjJwUU1DdGhCejJ2N2c?oc=5",
-      "published": "Tue, 08 Dec 2026 10:21:34 GMT",
-      "summary": "輝達有要求我國伺服器業者暫停出貨？經長回應了  UDN美國合規審查趨嚴，伺服器代工廠暫未受影響  Yahoo股市輝達晶片出口管制衝擊台廠！　經長龔明鑫認出貨延遲  ETtoday財經雲仁寶受NVIDIA風波波及 澄清出貨正常、2027成長目標不變  DIGITIMES經濟部擬擴大高階晶片出口管制 龔明鑫：查出違規轉運將嚴懲  公視新聞",
-      "source": "Google News Global",
-      "display_time": "12/08 18:21"
-    },
-    {
-      "title": "美軍准將穿制服現身中國珠海航展！督導2750億美元軍售案 - 自由軍武頻道",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBwZmx1M2ttOU9oRnFXSUhQUkd0aTc5SUZ4aFEtVUlianFaRkM2UHdFQWZBWFVDZXp5THhIZ01fdHo1Vk4zbWtJQVo5dmYtczhrdDNxRTMzT1BSd3h0OE9OctIBZkFVX3lxTE1aaVdWSmVRdFRrLWRVTkFoTm1JNUNGWWJNVUREdFZRZjgzUkVOWHNrNGdMeG1DNjRsYzlScjE2SzRsUFp4eG9mRUNMWTFxQ1Z6QTFzUk53b055UUhsQkEybXFTUktsUQ?oc=5",
-      "published": "Tue, 08 Dec 2026 08:46:00 GMT",
-      "summary": "美軍准將穿制服現身中國珠海航展！督導2750億美元軍售案  自由軍武頻道中國也有「見證者」無人機？廠商喊話年產10萬架 成我空防新挑戰  自由軍武頻道中國軍用人形機器人「大聖」登場 異質無人平台協同成焦點  DIGITIMES珠海航展開幕 美俄伊軍官到場觀摩  Rti 中央廣播電臺「天山」自製渦扇發動機現身珠海航展！中國航發稱已換裝戰機，外界臆測與殲-20有關 | 李靖棠 | 新聞  風傳媒",
-      "source": "Google News Global",
-      "display_time": "12/08 16:46"
-    },
-    {
-      "title": "AI、權值股強撐盤！台股收漲90點 成交量僅6000億 - Yahoo股市",
-      "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQcHQzZzV3ZllyVGRWZGsyejBUbGpXYkR4NFlTNTNrY1hQWE1Gb0NlSWZkclpWZXYtaVpBaHZNdC04WG5taWlEdV80REI2NmNQamtNN3AyZTNzM0UxNWxRVHVGQXBUTEJhWUo5dklfOW9qa1VqTnRaYWUtM3JabjZCSjRIbmstV1VodmNjQVRDdUVPaS1UOGFxTk5fNTY4UXc2RzdFOFlfd0FjN1REeTV3Z3AtdUc3ZGMxNUdORTJrV0RkbzlRQ3JmdkMxdjIwb3VUYUFXZ2cxTzN0WVRyWExfNUw1TmV1d3Bzb19TVjF0aTU4Q3BEY1BlRWRrNTJ2aGktWTM1TjFJSTBJTUNVN3FpRHB2eUxXQUpRV3ZYa1pjam42bHFwWUxhM1Nn?oc=5",
-      "published": "Tue, 08 Dec 2026 06:22:38 GMT",
-      "summary": "AI、權值股強撐盤！台股收漲90點 成交量僅6000億  Yahoo股市",
-      "source": "Google News Finance",
-      "display_time": "12/08 14:22"
+      "display_time": "12/09 02:39"
     }
   ]
 }
